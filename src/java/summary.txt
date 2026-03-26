@@ -1,0 +1,100 @@
+Summary for /storage/emulated/0/show-java/sources/exosware-free-pojajar-c99f74b2/jar-files/0.jar
+Decompiled with CFR 0.0
+
+
+ru.levin.manager.apiManager.ClientAPI
+----------------------------
+
+isClientUser(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 4[TRYBLOCK]
+
+
+ru.levin.modules.Function
+----------------------------
+
+playSound(boolean )
+  Unable to fully structure code
+
+
+ru.levin.modules.render.ClickGUI
+----------------------------
+
+getGuiColor()
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.util.KeyMappings
+----------------------------
+
+keyCode(java.lang.String )
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+modules.combat.AttackAura
+----------------------------
+
+findTarget()
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.modules.misc.TPLoot
+----------------------------
+
+onEvent(ru.levin.events.Event )
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.modules.movement.Speed
+----------------------------
+
+onEvent(ru.levin.events.Event )
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.modules.player.InvseeExploit
+----------------------------
+
+onEvent(ru.levin.events.Event )
+  Unable to fully structure code
+
+
+ru.levin.modules.player.RegionExploit
+----------------------------
+
+processData()
+  Unable to fully structure code
+
+
+ru.levin.modules.render.ClickGUI
+----------------------------
+
+getGuiColor()
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.modules.render.JumpCircles
+----------------------------
+
+renderCircles(ru.levin.events.impl.render.EventRender3D )
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.modules.render.SwingAnimations
+----------------------------
+
+renderSwordAnimation(net.minecraft.class_4587 float float net.minecraft.class_1306 )
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.modules.render.World
+----------------------------
+
+onEvent(ru.levin.events.Event )
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+resolveTime()
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
+
+
+ru.levin.util.KeyMappings
+----------------------------
+
+keyCode(java.lang.String )
+  Exception : org.benf.cfr.reader.b.a.a.c.y$c
